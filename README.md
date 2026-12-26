@@ -1,5 +1,9 @@
 # Semaphore and Shared Memory Project
 
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 This project provides an implementation of semaphore and shared memory operations in C using System V IPC mechanisms. It includes utility functions for creating, initializing, attaching, detaching, and destroying semaphores and shared memory segments. The code is structured to facilitate inter-process communication (IPC).
 
 ## Table of Contents
@@ -96,5 +100,4 @@ destroy_shared_memory(shm);
 ```
 
 ## License
-This project is open-source and available under the MIT License. Feel free to use, modify, and distribute it as needed.
-
+[MIT](LICENSE) © [Achraf Abdelkebir](https://github.com/aachraf94)
