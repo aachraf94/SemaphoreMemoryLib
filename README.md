@@ -33,7 +33,6 @@ project/
 ├── shared_memory.c     # Implementation of shared memory-related functions
 ├── shared_memory.h     # Header file for shared memory
 ├── main.c              # Template for implementing a full IPC workflow
-├── Makefile            # Build instructions (optional)
 └── README.md           # Project documentation
 ```
 
